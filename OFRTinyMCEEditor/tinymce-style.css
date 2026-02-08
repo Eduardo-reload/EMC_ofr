@@ -1,0 +1,63 @@
+.pcfRoot-OFRTinyMCEEditor {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.pcfRoot-OFRTinyMCEEditor .tox {
+  height: 100%;
+}
+
+.pcfRoot-OFRTinyMCEEditor .tox-tinymce {
+  height: 100% !important;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+  border: 0 !important;
+}
+
+.pcfRoot-OFRTinyMCEEditor .tox-editor-container {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.pcfRoot-OFRTinyMCEEditor .tox-sidebar-wrap {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.pcfRoot-OFRTinyMCEEditor .tox-edit-area {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
+.pcfRoot-OFRTinyMCEEditor .tox-edit-area__iframe,
+.pcfRoot-OFRTinyMCEEditor iframe {
+  height: 100% !important;
+}
+
+.pcfRoot-OFRTinyMCEEditor.isDisabled {
+  opacity: 0.85;
+  filter: grayscale(1);
+  cursor: not-allowed;
+}
+
+.pcfRoot-OFRTinyMCEEditor.isDisabled .tox * {
+  cursor: not-allowed !important;
+}
+
+.pcfRoot-OFRTinyMCEEditor.isDisabled .tox .tox-editor-header,
+.pcfRoot-OFRTinyMCEEditor.isDisabled .tox .tox-toolbar,
+.pcfRoot-OFRTinyMCEEditor.isDisabled .tox .tox-toolbar__primary,
+.pcfRoot-OFRTinyMCEEditor.isDisabled .tox .tox-statusbar {
+  pointer-events: none;
+}
+
+.pcfRoot-OFRTinyMCEEditor.isDisabled .tox .tox-menubar {
+  display: none;
+}

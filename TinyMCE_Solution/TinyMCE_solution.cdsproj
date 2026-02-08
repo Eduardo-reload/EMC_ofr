@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ProjectGuid>{9C4A7B30-9D6A-4E83-B2D5-4D47624F5D2B}</ProjectGuid>
+    <TargetFrameworkVersion>v4.6.2</TargetFrameworkVersion>
+    <TargetFramework>net462</TargetFramework>
+    <SolutionName>TinyMCE_solution</SolutionName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PFC_RichText.pcfproj" />
+  </ItemGroup>
+
+  <!--
+    This is a minimal placeholder .cdsproj that references the PCF project.
+    In a full PAC solution project, the build tooling and package references are
+    created by `pac solution init` / `pac solution add-reference`.
+  -->
+</Project>

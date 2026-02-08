@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control
+    namespace="OFRns"
+    constructor="OFRTinyMCEEditor"
+    version="1.0.0"
+    display-name-key="OFRTinyMCEEditor"
+    description-key="Offline TinyMCE Rich Text editor"
+    control-type="virtual">
+
+    <external-service-usage enabled="false">
+    </external-service-usage>
+
+    <property
+      name="contentHtml"
+      display-name-key="Content HTML"
+      description-key="Rich text HTML content"
+      of-type="Multiple"
+      usage="bound"
+      required="true" />
+
+    <property
+      name="displayMode"
+      display-name-key="Display Mode"
+      description-key="VIEW / EDIT / DISABLED / NEW / CREATE"
+      of-type="SingleLine.Text"
+      usage="input"
+      required="false" />
+
+    <property
+      name="width"
+      display-name-key="Width"
+      description-key="Editor width (px). Leave empty to use container width."
+      of-type="Whole.None"
+      usage="input"
+      required="false" />
+
+    <property
+      name="height"
+      display-name-key="Height"
+      description-key="Editor height (px). Leave empty to use container height."
+      of-type="Whole.None"
+      usage="input"
+      required="false" />
+
+    <property
+      name="borderColor"
+      display-name-key="Border Color"
+      description-key="Border color (CSS color)."
+      of-type="SingleLine.Text"
+      usage="input"
+      required="false" />
+
+    <property
+      name="borderWidth"
+      display-name-key="Border Width"
+      description-key="Border width (px)."
+      of-type="Whole.None"
+      usage="input"
+      required="false" />
+
+    <property
+      name="borderRadius"
+      display-name-key="Border Radius"
+      description-key="Border radius (px)."
+      of-type="Whole.None"
+      usage="input"
+      required="false" />
+
+    <property
+      name="borderStyle"
+      display-name-key="Border Style"
+      description-key="Border style (solid, dashed, none, ...)."
+      of-type="SingleLine.Text"
+      usage="input"
+      required="false" />
+
+    <resources>
+      <code path="index.ts" order="1" />
+
+      <css path="tinymce-style.css" order="1" />
+      <css path="assets/skins/ui/oxide/skin.min.css" order="2" />
+      <css path="assets/skins/content/default/content.min.css" order="3" />
+
+      <platform-library name="React" version="16.14.0" />
+    </resources>
+  </control>
+</manifest>
